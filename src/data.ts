@@ -1,6 +1,6 @@
 // ===== Centralized config. Replace the marked placeholders. =====
 export const GITHUB = import.meta.env.VITE_GITHUB_PROFILE
-export const LINKEDIN = import.meta.env.VITE_LINKIN_PROFILE// TODO: add your LinkedIn profile URL (link is hidden while empty)
+export const LINKEDIN = import.meta.env.VITE_LINKEDIN_PROFILE// TODO: add your LinkedIn profile URL (link is hidden while empty)
 export const EMAIL = import.meta.env.VITE_EMAIL // TODO: replace with your real email
 export const LOCATION = 'Nepal'
 
