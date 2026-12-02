@@ -61,7 +61,7 @@ export function About() {
     <section id="about" className="px-6 md:px-14 py-32 grid lg:grid-cols-12 gap-12">
       <h2 className="h text-5xl md:text-7xl lg:col-span-5" data-split>I like knowing how systems work under the hood.</h2>
       <div className="lg:col-span-6 lg:col-start-7 space-y-6 text-lg text-paper/80 leading-relaxed" data-reveal>
-        <p>I'm Sujan Bhandari, a BCA student and software developer from Nepal. I enjoy engineering modern web applications, designing scalable backend architectures, and exploring the intersection of artificial intelligence and software engineering.</p>
+        <p>I'm Sujan Bhandari, a  student and software developer from Nepal. I enjoy engineering modern web applications, designing scalable backend architectures, and exploring the intersection of artificial intelligence and software engineering.</p>
         <p>My work focuses on full-stack applications, real-time systems, microservices, and AI-powered solutions. I turn complex technical ideas into practical products.</p>
         <dl className="grid sm:grid-cols-3 gap-6 pt-8 border-t border-white/10 text-base">
           {[['Interests', 'Backend architecture, AI agents, creative frontend'], ['Approach', 'Understand the system first, then build it simply'], ['Learning', 'Continuous — every project teaches a new layer']].map(([t, d]) => <div key={t}><dt className="text-bronze text-sm">{t}</dt><dd className="mt-1 text-mute">{d}</dd></div>)}
